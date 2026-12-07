@@ -1,0 +1,25 @@
+VoxLock
+Copyright 2026 Arbaz Siddiqui
+
+The VoxLock model weights are fine-tuned from the REAL-TSE tfmap_context_causal_100 baseline checkpoint, trained by
+Ke Zhang and released through the REAL-TSE WeSep project (https://github.com/REAL-TSE/wesep-real-tse). Ke Zhang has
+confirmed that the inference code he wrote and the parameters he trained are available under Apache-2.0. This
+notice is attribution only and does not imply endorsement by the REAL-TSE organizers.
+
+wesep/ is the WeSep model code from the REAL-TSE challenge baseline (https://github.com/REAL-TSE/wesep-real-tse),
+Apache-2.0 per its source headers, used unchanged.
+
+demo/ort/ is ONNX Runtime Web 1.20.1 (https://github.com/microsoft/onnxruntime), MIT License, Copyright Microsoft.
+
+Demo recordings: Krisp Voice Isolation Benchmark (CC BY-NC 4.0, Krisp) and the AMI Meeting Corpus (CC BY 4.0).
+Second talker in the demo: LibriSpeech test-clean (CC BY 4.0), room-simulated.
+
+Additional notices for VoxLock SVD by Hansda
+
+Model changes: truncated SVD on mask and enrollment projections. This release keeps
+the four ECAPA layers used by the frame encoder. The bundled WeSep and WeSpeaker
+inference sources have package-local imports, and the WeSep encoder constructor
+is specialized to this checkpoint. Original source copyright headers are retained.
+WeSpeaker project: https://github.com/wenet-e2e/wespeaker (Apache-2.0).
+The example audio in this release is derived from LibriSpeech (CC BY 4.0).
+See examples/ATTRIBUTION.md for the recordings and changes.
