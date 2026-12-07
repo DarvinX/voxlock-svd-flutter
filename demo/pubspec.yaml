@@ -1,0 +1,19 @@
+name: voxlock_flutter_demo
+description: Flutter example for streaming target-speaker extraction with Sherpa ONNX.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.14.2
+dependencies:
+  flutter:
+    sdk: flutter
+  sherpa_onnx: 2.0.1
+  sherpa_onnx_android_x86_64: 2.0.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/samples/
+    - assets/models/
